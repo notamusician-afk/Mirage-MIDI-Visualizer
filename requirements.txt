@@ -1,0 +1,6 @@
+#Obligatory
+pygame
+mido
+
+#Optional 
+pyfluidsynth
