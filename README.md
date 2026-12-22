@@ -20,14 +20,8 @@ The UI is still on spanish but I'll soon add a translation to english and probab
 - FFmpeg
 - Fluidsynth CL
 
-  
-
 ## Testing
 
-[![Eduardo Dutra - Preludio Op.32 (MIDI Visualization)](https://youtube.com)](https://youtube.com)
-
-
+[![Eduardo Dutra - Preludio Op.32 (MIDI Visualization)](https://img.youtube.com/vi/cD1hKH1iiV0/hqdefault.jpg)](https://youtu.be/cD1hKH1iiV0)
 
 > P.D.: Only the requirements and readme were actually made by me.
-
-1. 
