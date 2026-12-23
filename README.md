@@ -10,13 +10,16 @@ The UI is still on spanish but I'll soon add a translation to english and probab
 - MIDI Visualization
 - MIDI Edition
 - Visual effects
-- 3D mode in retro game style
+- OpenGL Rendering
+- 3D mode
 - Export to .mp4 in 720p and 1080p and 30 or 60 fps
+- Integration of tinysoundfont for loading .sf2 files
 - Visual customization of notes, background, texture, note material, etc.
 
 ## Optional requirements
 
 - Tkinter (for linux)
+- Tinysoundfont
 - FFmpeg
 - Fluidsynth CL
 
